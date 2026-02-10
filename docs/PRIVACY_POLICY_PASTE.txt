@@ -1,0 +1,158 @@
+================================================================================
+  PARADISE NAIL STUDIO – PRIVACY POLICY / DATENSCHUTZ / CHÍNH SÁCH BẢO MẬT
+  Copy phần cần dán vào web (DE / EN / VI). Phiên bản đầy đủ 3 ngôn ngữ + tab: public/privacy-policy.html
+================================================================================
+
+--------------------------------------------------------------------------------
+🇩🇪 DEUTSCH (für Google Play & Web) – mit Website + App
+--------------------------------------------------------------------------------
+
+Wir freuen uns über Ihr Interesse an unserem Unternehmen und unserer Website. Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Nachfolgend informieren wir Sie über die Verarbeitung personenbezogener Daten bei der Nutzung unserer Website und der App „Paradise Nail Studio“.
+
+1. Verantwortlicher gemäß Art. 4 Abs. 7 DSGVO
+Paradise Nail
+Inhaber: Thanh Hoang An
+Kotternerstraße 70
+87435 Kempten (Allgäu), Deutschland
+Telefon: +49 15211848320
+E-Mail: info@paradise-nail-salon.de
+USt-IdNr.: DE327053992
+
+2. Erhebung und Speicherung personenbezogener Daten sowie Art und Zweck
+
+a) Beim Besuch der Website
+Beim Aufrufen unserer Website werden automatisch Informationen an den Server gesendet und temporär in einem Logfile gespeichert: IP-Adresse, Datum und Uhrzeit des Zugriffs, Name und URL der abgerufenen Datei, Referrer-URL, Browser und ggf. Betriebssystem sowie Name des Access-Providers. Zweck: reibungsloser Verbindungsaufbau, komfortable Nutzung, Systemsicherheit und -stabilität, administrative Zwecke. Rechtsgrundlage: Art. 6 Abs. 1 S. 1 lit. f DSGVO.
+
+b) Kontaktaufnahme per E-Mail oder Formular
+Wir speichern Ihre Angaben (Name, E-Mail, ggf. Telefon), um Ihre Anfrage zu bearbeiten. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
+
+c) Nutzung der App „Paradise Nail Studio“
+Erhoben werden: Kontaktdaten (Name, E-Mail, Telefon bei Buchung/Kiosk-Check-in); Buchungsdaten (Termine, Dienstleistungen, Salon, Status); Kamerazugriff nur für QR-Code-Erfassung (keine Speicherung von Fotos/Videos); technische Daten (Gerätetyp, Betriebssystem, Push-Token). Zweck: Terminbuchung, Bestätigungen per E-Mail/WhatsApp, Push-Benachrichtigungen, QR-Check-in, Kundenservice. Rechtsgrundlage: Art. 6 Abs. 1 lit. b, a und f DSGVO.
+
+3. Weitergabe von Daten
+Weitergabe nur bei Einwilligung, Vertragserfüllung, gesetzlicher Verpflichtung oder berechtigtem Interesse (Art. 6 DSGVO). Im App-Betrieb: Firebase (Google), Expo (Push), E-Mail-Dienstleister (z. B. IONOS), Meta/WhatsApp (nur bei Angabe der Telefonnummer). Wir verkaufen Ihre Daten nicht und geben sie nicht zu Werbezwecken weiter.
+
+4. Cookies (Website)
+Wir verwenden Session-Cookies und technisch notwendige Cookies. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO. Cookie-Einstellungen können Sie im Browser anpassen.
+
+5. Speicherdauer
+Logdaten bis zur automatisierten Löschung. Buchungs- und Kontaktdaten so lange wie für Abwicklung, Rechnungslegung und gesetzliche Aufbewahrung erforderlich. Auf Wunsch Löschung innerhalb von 30 Tagen nach Ihrer Anfrage.
+
+6. Betroffenenrechte
+Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Widerspruch (Art. 21), Datenübertragbarkeit (Art. 20), Beschwerde bei Aufsichtsbehörde (Art. 77 DSGVO). Zur Ausübung: E-Mail an info@paradise-nail-salon.de.
+
+7. Datensicherheit
+Wir verwenden beim Website-Besuch SSL (Secure Socket Layer) mit der höchsten von Ihrem Browser unterstützten Verschlüsselungsstufe.
+
+8. Aktualität und Änderung
+Diese Datenschutzerklärung hat den Stand Februar 2026. Die jeweils aktuelle Version kann jederzeit auf unserer Website unter dem Menüpunkt Datenschutz abgerufen werden.
+
+9. Kontakt
+Bei Fragen zum Datenschutz: info@paradise-nail-salon.de
+
+Stand: Februar 2026
+© Paradise Nail
+
+--------------------------------------------------------------------------------
+🇬🇧 ENGLISH (for web / international)
+--------------------------------------------------------------------------------
+
+Privacy Policy – Paradise Nail Studio
+
+1. Data Controller
+Paradise Nail
+Owner: Thanh Hoang An
+Kotternerstraße 70, 87435 Kempten (Allgäu), Germany
+Phone: +49 15211848320
+Email: info@paradise-nail-salon.de
+VAT ID: DE327053992
+
+2. Data We Collect
+• Contact information: Name, email address, phone number (when you book or check in at the kiosk)
+• Booking data: Appointments, selected services, salon, booking status (e.g. confirmed, completed)
+• Camera access: Only to scan QR codes (check-in, booking tracking). We do not store photos or videos.
+• Technical data: Device type, operating system, push token (for notifications)
+
+3. Purpose of Data Processing
+• Appointment booking and management
+• Sending booking confirmations and reminders by email and, if provided, WhatsApp
+• Push notifications (e.g. when it’s your turn), if you have agreed
+• QR code check-in and queue management at the salon
+• Customer service and support
+• Improving our services (e.g. troubleshooting)
+
+4. Legal Basis
+• Art. 6(1)(b) GDPR (performance of the booking contract)
+• Art. 6(1)(a) GDPR (consent for push notifications and optional WhatsApp)
+• Art. 6(1)(f) GDPR (legitimate interests, e.g. customer service)
+
+5. Data Sharing
+Your data is only shared with: Firebase (Google) for storage; Expo for push notifications; email provider (e.g. IONOS) for confirmation emails; Meta/WhatsApp only if you provide a phone number for WhatsApp confirmations. We do not sell your data or share it for advertising.
+
+6. Data Retention
+We retain booking and contact data as long as necessary for fulfilment, accounting and legal retention. On request we will delete your data within 30 days.
+
+7. Your Rights
+Access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20), object (Art. 21), lodge a complaint with a supervisory authority. Contact: info@paradise-nail-salon.de.
+
+8. Cookies and Website Tracking
+On this privacy page we use only technically necessary means; see cookie notice on the main site for details if applicable.
+
+9. Contact
+For privacy questions: info@paradise-nail-salon.de
+
+Last updated: February 2026
+© Paradise Nail
+
+--------------------------------------------------------------------------------
+🇻🇳 TIẾNG VIỆT (dán lên web tiếng Việt)
+--------------------------------------------------------------------------------
+
+Chính sách bảo mật – Paradise Nail Studio
+
+1. Đơn vị quản lý dữ liệu
+Paradise Nail
+Chủ sở hữu: Thanh Hoang An
+Kotternerstraße 70, 87435 Kempten (Allgäu), Germany
+Điện thoại: +49 15211848320
+Email: info@paradise-nail-salon.de
+Mã số thuế: DE327053992
+
+2. Dữ liệu chúng tôi thu thập
+• Thông tin liên hệ: Họ tên, email, số điện thoại (khi đặt lịch hoặc check-in tại kiosk)
+• Dữ liệu đặt lịch: Ngày giờ, dịch vụ đã chọn, salon, trạng thái đặt lịch (ví dụ: đã xác nhận, hoàn thành)
+• Quyền truy cập camera: Chỉ để quét mã QR (check-in, theo dõi lịch). Chúng tôi không lưu ảnh hay video.
+• Dữ liệu kỹ thuật: Loại thiết bị, hệ điều hành, token thông báo đẩy
+
+3. Mục đích xử lý dữ liệu
+• Đặt lịch và quản lý lịch hẹn
+• Gửi xác nhận và nhắc lịch qua email và (nếu có) WhatsApp
+• Thông báo đẩy (ví dụ khi đến lượt), nếu bạn đồng ý
+• Check-in bằng QR và quản lý số thứ tự tại salon
+• Dịch vụ khách hàng và hỗ trợ
+• Cải thiện dịch vụ (ví dụ xử lý lỗi)
+
+4. Cơ sở pháp lý
+• Điều 6 khoản 1 mục b GDPR (thực hiện hợp đồng đặt lịch)
+• Điều 6 khoản 1 mục a GDPR (đồng ý nhận thông báo đẩy và WhatsApp)
+• Điều 6 khoản 1 mục f GDPR (lợi ích chính đáng, ví dụ chăm sóc khách hàng)
+
+5. Chia sẻ dữ liệu
+Dữ liệu của bạn chỉ được chia sẻ với: Firebase (Google) để lưu trữ; Expo để gửi thông báo đẩy; nhà cung cấp email (ví dụ IONOS) để gửi email xác nhận; Meta/WhatsApp chỉ khi bạn cung cấp số điện thoại để nhận xác nhận qua WhatsApp. Chúng tôi không bán dữ liệu và không chia sẻ cho mục đích quảng cáo.
+
+6. Thời gian lưu trữ
+Chúng tôi lưu dữ liệu đặt lịch và liên hệ trong thời gian cần thiết để thực hiện đặt lịch, kế toán và luật lưu trữ. Theo yêu cầu, chúng tôi sẽ xóa dữ liệu của bạn trong vòng 30 ngày.
+
+7. Quyền của bạn
+Truy cập thông tin (Điều 15 GDPR), chỉnh sửa (Điều 16), xóa (Điều 17), hạn chế xử lý (Điều 18), chuyển dữ liệu (Điều 20), phản đối (Điều 21), khiếu nại với cơ quan giám sát. Liên hệ: info@paradise-nail-salon.de.
+
+8. Cookie và theo dõi trên website
+Trên trang chính sách bảo mật này chúng tôi chỉ dùng công cụ kỹ thuật cần thiết; chi tiết xem thông báo cookie trên trang chính (nếu có).
+
+9. Liên hệ
+Câu hỏi về bảo mật: info@paradise-nail-salon.de
+
+Cập nhật: Tháng 2, 2026
+© Paradise Nail
+
+================================================================================

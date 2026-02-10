@@ -1,0 +1,17 @@
+{
+  "name": "paradise-nail-backend",
+  "version": "1.0.0",
+  "description": "Backend for Paradise Nail Studio notifications",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node api/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.5",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "nodemailer": "^6.9.8"
+  }
+}

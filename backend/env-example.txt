@@ -1,0 +1,32 @@
+# ============================================
+# EMAIL (IONOS SMTP) - Bắt buộc khi deploy
+# ============================================
+SMTP_HOST=smtp.ionos.de
+SMTP_PORT=587
+SMTP_USER=info@paradise-nail-studio.de
+SMTP_PASS=your_ionos_email_password
+
+# ============================================
+# WHATSAPP (Meta Cloud API) - Gửi tin cho khách khi xác nhận lịch
+# ============================================
+# App ID (788090680330236) KHÔNG dùng trong backend.
+# Cần: Access token + PHONE NUMBER ID (trong Meta dashboard, KHÔNG phải số +84355947522).
+# Vào: developers.facebook.com → App → WhatsApp → API setup
+#   → Copy "Access token" và "Phone number ID" (cột bên cạnh số điện thoại).
+# Đổi tên file này thành .env rồi điền giá trị thật (không commit .env).
+WHATSAPP_TOKEN=your_access_token_from_meta
+WHATSAPP_PHONE_ID=your_phone_number_id_from_meta_dashboard
+
+# Webhook: chuỗi bất kỳ bạn đặt, phải trùng với "Verify token" trong Meta (WhatsApp → Configuration)
+WHATSAPP_VERIFY_TOKEN=paradise-nail-verify
+
+# ============================================
+# PUSH NOTIFICATION CHO ADMIN (chuông khi có lịch mới, dù app mở hay đóng)
+# ============================================
+# Cách 1: Dán trực tiếp Expo push token của admin (lấy từ app khi admin mở màn "Quản lý" / Admin Bookings).
+# Cách 2: Để backend tự lấy từ Firestore: thêm FIREBASE_SERVICE_ACCOUNT_JSON (chuỗi JSON service account từ Firebase Console).
+EXPO_PUSH_TOKEN_ADMIN=ExponentPushToken[xxxxxx]
+
+# Tùy chọn: JSON service account Firebase (để backend đọc token từ Firestore adminPushTokens/primary thay vì dùng EXPO_PUSH_TOKEN_ADMIN).
+# FIREBASE_SERVICE_ACCOUNT_JSON={"type":"service_account","project_id":"...",...}
+

@@ -1,0 +1,99 @@
+{
+  "expo": {
+    "name": "Paradise Nail Studio",
+    "slug": "paradise-nail-studio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "paradise-nail",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.paradise-nail-studio.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Kamera wird für QR-Code Check-in benötigt",
+        "CFBundleDisplayName": "Paradise Nails"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "de.paradise_nail_studio.app",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "Paradise Nail Studio",
+      "shortName": "Paradise Nails",
+      "description": "Đặt lịch nail online - Book nail appointments online",
+      "backgroundColor": "#000000",
+      "themeColor": "#E8C4BC"
+    },
+    "privacy": "public",
+    "extra": {
+      "privacyPolicyUrl": "https://www.paradise-nail-studio.de/datenschutzerklarung",
+      "termsOfServiceUrl": "https://www.paradise-nail-studio.de/nutzungsbedingungen",
+      "impressumUrl": "https://www.paradise-nail-studio.de/impressum",
+      "supportEmail": "info@paradise-nail-salon.de",
+      "companyName": "Paradise Nail",
+      "companyAddress": "Kotternerstraße 70, 87435 Kempten (Allgäu), Germany",
+      "companyVAT": "DE327053992",
+      "companyDirector": "Thanh Hoang An",
+      "eas": {
+        "projectId": "8dcaa1f0-9aa7-480a-b39a-0650e6da4b92"
+      }
+    },
+    "owner": "oanhhuynh",
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://www.paradise-nail-studio.de/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Kamera wird für QR-Code Check-in benötigt",
+          "microphonePermission": "Mikrofon wird nicht benötigt",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#E8C4BC",
+          "defaultChannel": "bookings",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

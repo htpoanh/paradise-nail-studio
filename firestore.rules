@@ -1,0 +1,146 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ============================================
+    // HELPER FUNCTIONS
+    // ============================================
+    
+    // Check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Check if user is admin
+    function isAdmin() {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    
+    // Check if user is staff or admin
+    function isStaffOrAdmin() {
+      return isAuthenticated() && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['admin', 'staff'];
+    }
+    
+    // Check if user owns the document
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // ============================================
+    // SERVICES - Dịch vụ
+    // ============================================
+    match /services/{serviceId} {
+      // Ai cũng có thể đọc services (cho web booking)
+      allow read: if true;
+      
+      // Chỉ admin mới được tạo/sửa/xóa
+      allow create, update, delete: if isAdmin();
+    }
+    
+    // ============================================
+    // SALONS - Chi nhánh
+    // ============================================
+    match /salons/{salonId} {
+      // Ai cũng có thể đọc salons
+      allow read: if true;
+      
+      // Chỉ admin mới được tạo/sửa/xóa
+      allow create, update, delete: if isAdmin();
+    }
+    
+    // ============================================
+    // BOOKINGS - Đặt lịch
+    // ============================================
+    match /bookings/{bookingId} {
+      // Khách hàng có thể tạo booking mới (từ web hoặc app)
+      allow create: if true;
+      
+      // Đọc booking:
+      // - Admin/Staff: đọc tất cả
+      // - Khách đã đăng nhập: đọc theo email/userId
+      // - Khách web (không đăng nhập): cho phép đọc để trang track-by-code hoạt động (tra cứu bằng mã)
+      allow read: if isStaffOrAdmin() || 
+                    (request.auth != null && (
+                      resource.data.customerEmail == request.auth.token.email ||
+                      resource.data.userId == request.auth.uid
+                    )) ||
+                    request.auth == null;
+      
+      // Cập nhật booking:
+      // - Admin/Staff: cập nhật tất cả (confirm, cancel, etc.)
+      // - Khách app: chỉ hủy booking của mình (userId)
+      // - Khách web (không đăng nhập): chỉ được cập nhật status -> cancelled (trang track hủy lịch)
+      allow update: if isStaffOrAdmin() ||
+                      (request.auth != null && isOwner(resource.data.userId) && 
+                       request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']) &&
+                       request.resource.data.status == 'cancelled') ||
+                      (request.auth == null &&
+                       request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt', 'cancelledBy']) &&
+                       request.resource.data.status == 'cancelled');
+      
+      // Xóa booking: chỉ admin
+      allow delete: if isAdmin();
+    }
+    
+    // ============================================
+    // USERS - Người dùng
+    // ============================================
+    match /users/{userId} {
+      // Đọc user:
+      // - Admin: đọc tất cả
+      // - User: chỉ đọc chính mình
+      allow read: if isAdmin() || isOwner(userId);
+      
+      // Tạo user: khi đăng ký
+      allow create: if isOwner(userId);
+      
+      // Cập nhật user:
+      // - Admin: cập nhật tất cả
+      // - User: chỉ cập nhật chính mình (không thể tự đổi role)
+      allow update: if isAdmin() ||
+                      (isOwner(userId) && 
+                       !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']));
+      
+      // Xóa user: chỉ admin
+      allow delete: if isAdmin();
+    }
+    
+    // ============================================
+    // PENDING NOTIFICATIONS - Thông báo chưa gửi (retry)
+    // ============================================
+    match /pendingNotifications/{notifId} {
+      // Admin trang web ghi vào khi backend không phản hồi
+      allow create: if true;
+      allow read, update, delete: if isStaffOrAdmin();
+    }
+    
+    // ============================================
+    // PUSH TOKENS - Token thông báo
+    // ============================================
+    match /pushTokens/{tokenId} {
+      // Ai cũng có thể đăng ký token
+      allow create: if true;
+      allow read, update: if isAuthenticated();
+      allow delete: if isAdmin() || isOwner(resource.data.userId);
+    }
+    
+    // ============================================
+    // STATISTICS - Thống kê (chỉ admin)
+    // ============================================
+    match /statistics/{statId} {
+      allow read: if isStaffOrAdmin();
+      allow write: if isAdmin();
+    }
+    
+    // ============================================
+    // DEFAULT - Mặc định từ chối
+    // ============================================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
